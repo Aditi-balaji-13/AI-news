@@ -24,7 +24,7 @@ A Python-based automated news summarization and publishing tool that fetches new
 ┌─────────────────────────────────────────────────────┐
 │              TRIGGER LAYER                          │
 │  ┌─────────────────┐    ┌─────────────────────┐    │
-│  │ Task Scheduler  │    │  python [run.py](http://_vscodecontentref_/#%7B%22uri%22%3A%7B%22%24mid%22%3A1%2C%22fsPath%22%3A%22%2FUsers%2Faditib%2FDesktop%2FResearch%20project%2Fdaily_news%2Frun.py%22%2C%22path%22%3A%22%2FUsers%2Faditib%2FDesktop%2FResearch%20project%2Fdaily_news%2Frun.py%22%2C%22scheme%22%3A%22file%22%7D%7D)       │    │
+│  │ Task Scheduler  │    │  python [run.py]      │    │
 │  │ 7:00 AM daily   │    │  (manual anytime)    │    │
 │  └────────┬────────┘    └──────────┬──────────┘    │
 └───────────┼──────────────────────────┼──────────────┘
@@ -74,19 +74,22 @@ A Python-based automated news summarization and publishing tool that fetches new
 │   Stitches all 6 summaries into one audio stream    │
 └─────────────────────────────────────────────────────┘
 ---
+
 ## 🔑 API Keys You Need (all free)
 Service	Where to Get	Free Limit
 Groq	console.groq.com	~14,400 req/day on free
 NewsAPI	newsapi.org/register	100 req/day
 WordPress	Your WP Admin → Users → Application Passwords	Unlimited
---
+---
+
 ## ⚙️ Scheduling Setup
 Mac
 Add to crontab -e:
 
 Windows
 Use Task Scheduler → trigger at 7:00 AM → action:
---
+---
+
 ## 💡 Key Design Decisions
 Groq over OpenAI: Faster, free, and Llama 3.3 70B is excellent for news summarization.
 RSS as fallback: If NewsAPI quota runs out mid-day, RSS keeps working.
