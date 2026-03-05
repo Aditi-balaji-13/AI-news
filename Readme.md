@@ -88,6 +88,7 @@ Add to crontab -e:
 
 Windows
 Use Task Scheduler → trigger at 7:00 AM → action:
+
 ---
 
 ## 💡 Key Design Decisions
@@ -95,4 +96,5 @@ Groq over OpenAI: Faster, free, and Llama 3.3 70B is excellent for news summariz
 RSS as fallback: If NewsAPI quota runs out mid-day, RSS keeps working.
 Web Speech API for TTS: Zero cost, no MP3 files, works in Chrome/Safari natively.
 WordPress REST API: No plugins needed, works with any WordPress.com or self-hosted site.
+
 Local HTML backup: Even if WordPress is down, you always have the file locally.
