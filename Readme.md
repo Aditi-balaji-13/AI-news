@@ -73,28 +73,23 @@ A Python-based automated news summarization and publishing tool that fetches new
 │   ▶ Play  ⏸ Pause  ⏹ Stop  🔊 Speed control       │
 │   Stitches all 6 summaries into one audio stream    │
 └─────────────────────────────────────────────────────┘
+
 ---
 
 ## 🔑 API Keys You Need (all free)
-Service	Where to Get	Free Limit
-Groq	console.groq.com	~14,400 req/day on free
-NewsAPI	newsapi.org/register	100 req/day
-WordPress	Your WP Admin → Users → Application Passwords	Unlimited
+
+| Service   | Where to Get                                   | Free Limit                |
+|-----------|-----------------------------------------------|---------------------------|
+| Groq      | [console.groq.com](https://console.groq.com)  | ~14,400 req/day on free   |
+| NewsAPI   | [newsapi.org/register](https://newsapi.org/register) | 100 req/day              |
+| WordPress | Your WP Admin → Users → Application Passwords | Unlimited                 |
+
 ---
 
 ## ⚙️ Scheduling Setup
-Mac
-Add to crontab -e:
 
-Windows
-Use Task Scheduler → trigger at 7:00 AM → action:
-
----
-
-## 💡 Key Design Decisions
-Groq over OpenAI: Faster, free, and Llama 3.3 70B is excellent for news summarization.
-RSS as fallback: If NewsAPI quota runs out mid-day, RSS keeps working.
-Web Speech API for TTS: Zero cost, no MP3 files, works in Chrome/Safari natively.
-WordPress REST API: No plugins needed, works with any WordPress.com or self-hosted site.
-
-Local HTML backup: Even if WordPress is down, you always have the file locally.
+### Mac
+Add to `crontab -e`:
+```bash
+0 7 * * * cd ~/daily-news && python [run.py]
+```
