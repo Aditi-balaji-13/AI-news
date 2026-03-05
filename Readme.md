@@ -73,7 +73,7 @@ A Python-based automated news summarization and publishing tool that fetches new
 │   ▶ Play  ⏸ Pause  ⏹ Stop  🔊 Speed control       │
 │   Stitches all 6 summaries into one audio stream    │
 └─────────────────────────────────────────────────────┘
-
+```
 ---
 
 ## 🔑 API Keys You Need (all free)
